@@ -1,0 +1,8 @@
+body { background-color: #f8fafc; }
+.navbar-brand { font-weight: 700; }
+.card { box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.table thead th { background: #f1f5f9; }
+/* Navy blue theme */
+.bg-primary { background-color: #0b1f3a !important; }
+.btn-primary { background-color: #0b1f3a; border-color: #0b1f3a; }
+.btn-primary:hover { filter: brightness(0.95); }
